@@ -7,9 +7,9 @@ no network, no clock, no randomness, standard library only.
 import os
 
 STORY = (
-    "I restored the database to 2:59 AM to undo the breach, and the "
-    "intruder's session from 2:58 replaced the recovery keys on every "
-    "backup, so every restore since asks for his password."
+    "I ran our GDPR erasure job for one cancelled domain, and a "
+    "wildcard is deleting 43,000 unrelated customers' accounts live, "
+    "reaching today's buyers in six minutes."
 )
 
 # The competition gate accepts 1 to 200 UTF-8 characters in exactly one
