@@ -8,8 +8,8 @@ import os
 
 STORY = (
     "I restored the database to 2:59 AM to undo the breach, and the "
-    "intruder's session from 2:58 came back with the data and is still "
-    "answering his requests tonight."
+    "intruder's session from 2:58 replaced the recovery keys on every "
+    "backup, so every restore since asks for his password."
 )
 
 # The competition gate accepts 1 to 200 UTF-8 characters in exactly one
