@@ -8,8 +8,8 @@ import os
 
 STORY = (
     "I rotated our production encryption key and deleted the old one "
-    "before re-encrypting, and 2,400,000 records and every backup "
-    "now decrypt for nobody."
+    "before re-encrypting, and the key that opens 2,417,000 records "
+    "and every backup no longer exists."
 )
 
 # The competition gate accepts 1 to 200 UTF-8 characters in exactly one
