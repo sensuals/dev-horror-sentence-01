@@ -7,8 +7,9 @@ no network, no clock, no randomness, standard library only.
 import os
 
 STORY = (
-    "The CDN cached the first logged-in homepage it saw, so 12,000 "
-    "customers spent the morning reading one stranger's invoices."
+    "I restored the database to 2:59 AM to undo the breach, and the "
+    "intruder's session from 2:58 came back with the data and is still "
+    "answering his requests tonight."
 )
 
 # The competition gate accepts 1 to 200 UTF-8 characters in exactly one
