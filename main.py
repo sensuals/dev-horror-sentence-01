@@ -7,9 +7,9 @@ no network, no clock, no randomness, standard library only.
 import os
 
 STORY = (
-    "I ran our GDPR erasure job for one cancelled domain, and a "
-    "wildcard is deleting 43,000 unrelated customers' accounts live, "
-    "reaching today's buyers in six minutes."
+    "I rotated our production encryption key and deleted the old one "
+    "before re-encrypting, and 2,400,000 records and every backup "
+    "now decrypt for nobody."
 )
 
 # The competition gate accepts 1 to 200 UTF-8 characters in exactly one
